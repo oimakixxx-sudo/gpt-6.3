@@ -1,0 +1,10 @@
+{
+  "name": "بن همام",
+  "short_name": "بن همام",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/sitar-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/sitar-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

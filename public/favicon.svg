@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -5 58 58" fill="none">
+<title>بن همام</title>
+<defs>
+  <linearGradient id="tile" x1="0" y1="0" x2="0.75" y2="1">
+    <stop stop-color="#f4fffc"/>
+    <stop offset="1" stop-color="#cef2e7"/>
+  </linearGradient>
+</defs>
+<rect id="background" x="-4.5" y="-4.5" width="57" height="57" rx="14" fill="url(#tile)" stroke="#b8e2d7"/>
+<rect x="1" y="3" width="46" height="3.5" rx="1.75" fill="#087965"/>
+<g id="drape">
+<path d="M4 9h18.5C21.6 18 16 26.3 10 29H4z" fill="#087965"/>
+<path d="M4 9h6.5C10 19 8.7 24.3 6.7 29H4z" fill="#11a185"/>
+<path d="M15 9h3.6c-1.2 8.8-4.8 15.4-10 19.8C12.1 23.3 14.2 16 15 9Z" fill="#075648"/>
+<path d="M4 33.5h6c.6 4.1 2.2 7.7 4.5 11H4z" fill="#087965"/>
+<path d="M4 33.5h2.9L8.4 44.5H4z" fill="#11a185"/>
+<rect x="2.8" y="29.8" width="8.8" height="2.9" rx="1.4" fill="#c29a5c"/>
+</g><use href="#drape" transform="translate(48 0) scale(-1 1)"/>
+</svg>
